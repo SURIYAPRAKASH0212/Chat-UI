@@ -26,14 +26,12 @@ body {
     overflow: hidden;
 }
 
-/* App Container */
 .app-container {
     display: flex;
     height: 100dvh;
     width: 100%;
 }
 
-/* Sidebar */
 .sidebar {
     width: 260px;
     background-color: var(--sidebar-bg);
@@ -149,7 +147,6 @@ body {
     border-radius: 50%;
 }
 
-/* Main Chat Area */
 .chat-area {
     flex: 1;
     display: flex;
@@ -196,7 +193,6 @@ body {
     color: var(--text-secondary);
 }
 
-/* Messages */
 .messages-container {
     flex: 1;
     overflow-y: auto;
@@ -217,7 +213,6 @@ body {
     line-height: 1.6;
 }
 
-/* AI Message */
 .message-wrapper.ai {
     justify-content: flex-start;
 }
@@ -249,7 +244,6 @@ body {
 }
 
 
-/* User Message */
 .message-wrapper.user {
     justify-content: center;
 }
@@ -317,7 +311,6 @@ body {
     height: 150px;
 }
 
-/* Input Area */
 .input-area-wrapper {
     position: absolute;
     bottom: 0;
